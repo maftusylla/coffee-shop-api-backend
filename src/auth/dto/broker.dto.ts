@@ -52,7 +52,7 @@ export class BrokerSessionDto {
   expiresIn: number;
 
   @ApiProperty({
-    example: 'https://coffee-shop-api-ic50.onrender.com/api/v2',
+    example: 'https://coffee-shop-api-p2kp.onrender.com/api/v2',
     description: "Adresse de l'API à utiliser avec ce token",
   })
   baseUrl: string;

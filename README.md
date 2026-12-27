@@ -15,11 +15,11 @@ Pour les apprenants : rien à installer, il suffit de renseigner l'adresse de l'
 
 | Usage | Adresse |
 |---|---|
-| `BASE_URL` **V1** (sans authentification, pour commencer) | `https://coffee-shop-api-ic50.onrender.com/api/v1` |
-| `GATEWAY_URL` **V2** (avec authentification) | `https://coffee-shop-api-ic50.onrender.com/api/v2` |
-| **Swagger V1** : documentation interactive | https://coffee-shop-api-ic50.onrender.com/docs/v1 |
-| **Swagger V2** : documentation interactive | https://coffee-shop-api-ic50.onrender.com/docs/v2 |
-| État de l'API | https://coffee-shop-api-ic50.onrender.com/api/health |
+| `BASE_URL` **V1** (sans authentification, pour commencer) | `https://coffee-shop-api-p2kp.onrender.com/api/v1` |
+| `GATEWAY_URL` **V2** (avec authentification) | `https://coffee-shop-api-p2kp.onrender.com/api/v2` |
+| **Swagger V1** : documentation interactive | https://coffee-shop-api-p2kp.onrender.com/docs/v1 |
+| **Swagger V2** : documentation interactive | https://coffee-shop-api-p2kp.onrender.com/docs/v2 |
+| État de l'API | https://coffee-shop-api-p2kp.onrender.com/api/health |
 
 ---
 
@@ -108,7 +108,7 @@ Avec le boilerplate de la formation (`tcmpp-boilerplate`), dans `utils/config.js
 DEV: true,
 SIMULATE: true,                        // dans l'outil TCMPP, sans téléphone
 APP_ID: 'coffee-shop-miniapp',         // pas de secret à renseigner
-GATEWAY_URL: 'https://coffee-shop-api-ic50.onrender.com/api/v2',
+GATEWAY_URL: 'https://coffee-shop-api-p2kp.onrender.com/api/v2',
 MERCHANT_CODE: '123456',               // code de test : le SDK exige un code numérique
 ```
 
@@ -304,7 +304,7 @@ Les prix (`price`, `total`, `lineTotal`) sont des **entiers en FCFA**. Le front 
 
 Les mini apps n'appellent que des domaines **HTTPS déclarés** dans la console :
 
-- **request** : `https://coffee-shop-api-ic50.onrender.com`
+- **request** : `https://coffee-shop-api-p2kp.onrender.com`
 - **downloadFile / images** : `https://images.unsplash.com` et/ou `https://res.cloudinary.com`
 
 En local, activer l'option de l'outil de développement qui désactive la vérification des domaines.
@@ -394,8 +394,8 @@ Chaque push sur `main` redéploie l'API et applique les nouvelles migrations.
 
 ### 3. Brancher la mini app
 
-- V1 : `BASE_URL` = `https://coffee-shop-api-ic50.onrender.com/api/v1`.
-- Déclarer `https://coffee-shop-api-ic50.onrender.com` dans les domaines **request** de la console TCMPP.
+- V1 : `BASE_URL` = `https://coffee-shop-api-p2kp.onrender.com/api/v1`.
+- Déclarer `https://coffee-shop-api-p2kp.onrender.com` dans les domaines **request** de la console TCMPP.
 - V1 : donner un numéro de test différent à chaque apprenant.
 - V2 : donner aux apprenants `APP_ID` et `GATEWAY_URL` (voir plus haut). Aucun secret à distribuer.
 
